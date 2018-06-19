@@ -15,7 +15,7 @@
     + [大盘周期数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘周期数据)
     + [大盘报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘报价数据)
     + [报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#报价数据)
-    + [周期行情数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#周期行情数据)
+    + [周期数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#周期行情数据)
     + [成交数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#成交数据)
     + [订单数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#订单数据)
 
@@ -27,7 +27,7 @@
     + [大盘周期频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#大盘周期频道)
     + [大盘报价频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#大盘报价频道)
     + [报价频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#报价频道)
-    + [周期行情频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#周期行情频道)
+    + [周期频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#周期行情频道)
     + [成交频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#成交频道)
     + [订单频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#订单频道)
 
