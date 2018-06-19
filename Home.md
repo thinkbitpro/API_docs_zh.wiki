@@ -11,7 +11,7 @@
 ## REST 行情 API
 + [REST简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#REST简介)
 + [响应格式](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#响应格式)
-+ [路径](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#路径)
++ [端点](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#路径)
     + [大盘周期数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘周期数据)
     + [大盘报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘报价数据)
     + [报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#报价数据)
@@ -31,7 +31,7 @@
     + [成交频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#成交频道)
     + [订单频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#订单频道)
 
-# 行情 API v1
+# ~~行情 API v1~~
 
 ## REST 行情 API
 + [REST简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v1_reference#REST简介)
