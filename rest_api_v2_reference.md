@@ -497,5 +497,6 @@ curl https://api.thinkbit-beta.com/v2/time
 {
     "iso":"2018-06-19T16:28:22.755Z",   // ISO8601 (yyyy-MM-ddTHH:mm:ss.SSSZZ) 格式时间戳
     "mills":1529425702755,              // 时间戳，单位为毫秒
-    "epoch":1529425702}                 // Unix time
+    "epoch":1529425702                  // Unix time
+}
 ```
