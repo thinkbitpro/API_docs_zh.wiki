@@ -264,7 +264,7 @@ var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/ticker/EOS_BTC");
 
 
 
-### 周期行情频道
+### 周期频道
 
 URI：**/v2/history/{pair}/{period}**  
 参数：
