@@ -482,3 +482,20 @@ curl https://api.thinkbit-beta.com/v2/handicap/EOS_BTC?offset=0&accuracy=1&size=
     }
 }
 ```
+
+### 获取服务器时间
+  
+URI：**/v2/time**  
+请求方式：**GET**  
+请求参数：无  
+请求示例：
+``` text
+curl https://api.thinkbit-beta.com/v2/time
+```
+响应示例：
+``` javascript
+{
+    "iso":"2018-06-19T16:28:22.755Z",   // ISO8601 (yyyy-MM-ddTHH:mm:ss.SSSZZ) 格式时间戳
+    "mills":1529425702755,              // 时间戳，单位为毫秒
+    "epoch":1529425702}                 // Unix time
+```

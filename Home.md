@@ -18,6 +18,7 @@
     + [周期数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#周期数据)
     + [成交数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#成交数据)
     + [订单数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#订单数据)
+    + [获取服务器时间](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#获取服务器时间)
 
 ## WebSocket API
 + [WebSocket简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#WebSocket简介)
