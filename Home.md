@@ -22,7 +22,7 @@
 + [WebSocket简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#WebSocket简介)
 + [连接频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#连接频道)
 + [推送格式](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#推送格式)
-+ 公共频道
++ [公共频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#公共频道)
     + [大盘周期频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#大盘周期频道)
     + [大盘报价频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#大盘报价频道)
     + [报价频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#报价频道)
