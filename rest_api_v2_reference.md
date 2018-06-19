@@ -21,7 +21,7 @@
 }
 ```
 
-## 路径
+## 端点
 
 ### 大盘周期数据
 URI：**/v2/market/history/{period}**  
