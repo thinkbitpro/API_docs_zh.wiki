@@ -8,7 +8,7 @@
 + [订单API](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/trade_api_reference#订单服务)
 
 # 行情 API v2
-## REST 行情 API
+## REST API
 + [REST简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#REST简介)
 + [响应格式](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#响应格式)
 + [端点](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#端点)
@@ -32,7 +32,7 @@
     + [订单频道](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#订单频道)
 
 # ~~行情 API v1~~
-v1版本已过时，将在未来停止提供支持，推荐使用v2版本；
+> v1版本已过时，将在未来停止提供支持，推荐使用v2版本；
 + [REST API v1](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v1_reference)
 + [WebSocket API v1](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v1_reference)
 + [API 数据格式](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/dataformat_reference)
