@@ -10,13 +10,14 @@
 # 行情 API v2
 ## REST 行情 API
 + [REST简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#REST简介)
-+ [报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#报价数据)
-+ [大盘数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘数据)
-+ [历史行情数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#单个交易交易对历史行情数据)
-+ [历史时期行情数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#单个交易对某历史时期行情数据)
-+ [逐笔成交数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#逐笔成交数据)
-+ [买卖双方数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#单个品种买卖双方数据)
-+ [获取服务器时间](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#获取服务器时间)
++ [响应格式](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#响应格式)
++ [路径](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#路径)
+    + [大盘周期数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘周期数据)
+    + [大盘报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#大盘报价数据)
+    + [报价数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#报价数据)
+    + [周期行情数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#周期行情数据)
+    + [成交数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#成交数据)
+    + [订单数据](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/rest_api_v2_reference#订单数据)
 
 ## WebSocket API
 + [WebSocket简介](https://github.com/thinkbitpro/API_docs_zh-CN/wiki/websocket_api_v2_reference#WebSocket简介)
