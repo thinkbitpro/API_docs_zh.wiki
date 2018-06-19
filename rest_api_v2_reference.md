@@ -1,4 +1,4 @@
-# REST API v2 参考
+# REST API 参考 v2
 
 ## REST简介
 
@@ -14,17 +14,67 @@
 示例如下：
 ``` javascript
 {
-    "code":0,   // 预留状态码，当前版本尚未使用
+    "code":0,   // 状态码，正确响应时为0
     "data":{
         ...     // 推送数据
     }
 }
 ```
 
-## 端点
+### 状态码
+
+#### 1001 参数缺失
+
+示例如下：
+
+``` javascript
+{
+    "code": 1001,     // 状态码
+    "data": "pair"    // 缺失的参数
+}
+```
+
+#### 1002 参数无效
+
+示例如下：
+
+``` javascript
+{
+    "code": 1002,     // 状态码
+    "data": "pair"    // 无效的参数
+}
+```
+
+
+
+#### 1003 参数类型不匹配
+
+示例如下：
+
+``` javascript
+{
+    "code": 1003,     // 状态码
+    "data": "pair"    // 类型不匹配的参数
+}
+```
+
+​
+
+#### 1004 交易对不存在
+
+示例如下：
+
+``` javascript
+{
+    "code":1004,      // 状态码
+    "data":"1111"     // 不存在的交易对名称
+}
+```
+
+## 路径
 
 ### 大盘周期数据
-URI：**/v2/market/history/{period}**  
+URI：**/v2/market/history?period={period}**  
 
 | 参数名         | 类型        | 说明 | 是否必需 |
 | ------------- |:------------- | :-----| :-----:|
@@ -42,7 +92,7 @@ URI：**/v2/market/history/{period}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/market/history/{period}
+curl https://api.thinkbit-beta.com/v2/market/history?period=1m
 ```
 
 响应示例：
@@ -165,13 +215,10 @@ curl https://api.thinkbit-beta.com/v2/ticker/EOS_BTC
 }
 ```
 
+### 周期数据
 
-
-
-
-### 周期行情数据
-
-URI：**/v2/history/{pair}/{period}?size={size}**  
+### 按结果集长度查询周期数据  
+URI：**/v2/history/{pair}?period={period}&size={size}**  
 请求方式：**GET**  
 参数：
 
@@ -181,7 +228,7 @@ URI：**/v2/history/{pair}/{period}?size={size}**
 | period | 字符串 | 行情周期 | 是 |
 | size | 整型 | 结果集长度 | 是 |
 
-#### 周期参数(**period**)
+##### 周期参数(**period**)
 
 |  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -193,7 +240,7 @@ URI：**/v2/history/{pair}/{period}?size={size}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/history/EOS_BTC/1m?size=2
+curl https://api.thinkbit-beta.com/v2/history/EOS_BTC?period=1m&size=2
 ```
 
 响应示例：
@@ -219,6 +266,88 @@ curl https://api.thinkbit-beta.com/v2/history/EOS_BTC/1m?size=2
         },
         {
             "time":1528988640000,
+            "values":[
+                "0.00195183",
+                "0.00195183",
+                "0.00195183",
+                "0.00195183",
+                "0",
+                "0",
+                "0.00195183",
+                "0",
+                "8.33"
+            ],
+            "pair":"EOS_BTC"
+        }
+    ]
+}
+```
+
+#### 指定时间范围查询周期数据  
+URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**  
+请求方式：**GET**  
+请求参数：
+
+| 参数名         | 类型        | 类型  | 是否必需 |
+| ------------- |:------------- | :-----| :-----:|
+| pair | 字符串 | 交易对名称 | 是 |
+| period | 字符串 | 行情周期 | 是 |
+| begin | 长整型 | 查询起始时间，单位为毫秒 | 是 |
+| end | 长整型 | 查询结束时间，单位为毫秒 | 是 |
+
+##### 周期参数(**period**)
+
+|  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |  
+|  5m   |  五分钟  |  2h   |  两小时  |  1w   |    周    |
+|  15m  | 十五分钟 |  4h   |  四小时  |  1M   |    月    |
+|  30m  | 三十分钟 |  6h   |  六小时  |
+|       |         |  12h  | 十二小时 |
+
+请求示例：
+``` text
+curl https://api.thinkbit-beta.com/v2/history/millis/EOS_BTC?period=1m&begin=1529337599000&end=1529423999000
+```
+
+响应示例：  
+``` javascript
+{
+    "code":0,
+    "data":[
+        {
+            "time":1529337600000,   // 时间，单位毫秒
+            "values":[
+                "0.00195183",       // 起始价
+                "0.00195183",       // 结束价
+                "0.00195183",       // 最低价
+                "0.00195183",       // 最高价
+                "0",                // 成交量
+                "0",                // 成交额
+                "0.00195183",       // 上一周期结束价
+                "0",                // 成交笔数
+                "8.33"              // 现量
+            ],
+            "pair":"EOS_BTC"        // 交易对名称
+        },
+        {
+            "time":1529337660000,
+            "values":[
+                "0.00195183",
+                "0.00195183",
+                "0.00195183",
+                "0.00195183",
+                "0",
+                "0",
+                "0.00195183",
+                "0",
+                "8.33"
+            ],
+            "pair":"EOS_BTC"
+        },
+        ...
+        {
+            "time":1529418300000,
             "values":[
                 "0.00195183",
                 "0.00195183",
