@@ -34,6 +34,6 @@
 
 # ~~行情 API v1~~
 > v1版本已过时，将在未来停止提供支持，推荐使用v2版本；
-+ [REST API v1](https://github.com/thinkbitpro/API_docs_zh/wiki/rest_api_v1_reference)
-+ [WebSocket API v1](https://github.com/thinkbitpro/API_docs_zh/wiki/websocket_api_v1_reference)
-+ [API 数据格式](https://github.com/thinkbitpro/API_docs_zh/wiki/dataformat_reference)
++ [~~REST API v1~~](https://github.com/thinkbitpro/API_docs_zh/wiki/rest_api_v1_reference)
++ [~~WebSocket API v1~~](https://github.com/thinkbitpro/API_docs_zh/wiki/websocket_api_v1_reference)
++ [~~API 数据格式~~](https://github.com/thinkbitpro/API_docs_zh/wiki/dataformat_reference)
