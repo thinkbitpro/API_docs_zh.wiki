@@ -268,7 +268,7 @@ URI：**/v1/time**
 }
 ```
 
-[$Period]: https://github.com/thinkbitpro/API_docs_zh-CN/wiki/dataformat_reference#周期参数
-[$Accuracy]: https://github.com/thinkbitpro/API_docs_zh-CN/wiki/dataformat_reference#浮点数末位保留精度
-[$Offset]: https://github.com/thinkbitpro/API_docs_zh-CN/wiki/dataformat_reference#浮点位偏移量
-[$StatusCode]: https://github.com/thinkbitpro/API_docs_zh-CN/wiki/dataformat_reference#状态码
+[$Period]: https://github.com/thinkbitpro/API_docs_zh/wiki/dataformat_reference#周期参数
+[$Accuracy]: https://github.com/thinkbitpro/API_docs_zh/wiki/dataformat_reference#浮点数末位保留精度
+[$Offset]: https://github.com/thinkbitpro/API_docs_zh/wiki/dataformat_reference#浮点位偏移量
+[$StatusCode]: https://github.com/thinkbitpro/API_docs_zh/wiki/dataformat_reference#状态码
