@@ -75,14 +75,12 @@
 
 ### 大盘周期数据
 URI：**/v2/market/history?period={period}**  
-请求方式：**GET**  
-参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
 | ------------- |:------------- | :-----| :-----:|
 | period | 字符串 | 行情周期 | 是 |
 
-周期参数(**period**)
+#### 周期参数(**period**)
 
 |  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -138,7 +136,6 @@ curl https://api.thinkbit-beta.com/v2/market/history?period=1m
 
 ### 大盘报价数据
 URI：**/v2/market/ticker**  
-请求方式：**GET**  
 
 请求示例：
 ``` text
@@ -220,7 +217,7 @@ curl https://api.thinkbit-beta.com/v2/ticker/EOS_BTC
 
 ### 周期数据
 
-#### 按结果集长度查询周期数据  
+### 按结果集长度查询周期数据  
 URI：**/v2/history/{pair}?period={period}&size={size}**  
 请求方式：**GET**  
 参数：
@@ -231,7 +228,7 @@ URI：**/v2/history/{pair}?period={period}&size={size}**
 | period | 字符串 | 行情周期 | 是 |
 | size | 整型 | 结果集长度 | 是 |
 
-周期参数(**period**)
+##### 周期参数(**period**)
 
 |  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -441,7 +438,7 @@ URI：**/v2/handicap/{pair}?offset={offset}&accuracy={accuracy}&size={size}**
 用于涉及买卖双方的API，进位模式half_even，可选范围：**0～10**；
 偏移量最大为10，当交易品种浮点位精度小于10时，最大偏移量为该交易品种浮点位精度
 
-响应格式：
+推送格式：
 
 | 参数名         | 类型  | 说明          |
 | :------------ | :-----|:------------- |
