@@ -92,7 +92,7 @@ URI：**/v2/market/history?period={period}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/market/history?period=1m
+curl https://api.thinkbit.com/v2/market/history?period=1m
 ```
 
 响应示例：
@@ -139,7 +139,7 @@ URI：**/v2/market/ticker**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/market/ticker
+curl https://api.thinkbit.com/v2/market/ticker
 ```
 
 响应示例：
@@ -191,7 +191,7 @@ URI：**/v2/ticker/{pair}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/ticker/EOS_BTC
+curl https://api.thinkbit.com/v2/ticker/EOS_BTC
 ```
 
 响应示例：
@@ -240,7 +240,7 @@ URI：**/v2/history/{pair}?period={period}&size={size}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/history/EOS_BTC?period=1m&size=2
+curl https://api.thinkbit.com/v2/history/EOS_BTC?period=1m&size=2
 ```
 
 响应示例：
@@ -307,7 +307,7 @@ URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/history/millis/EOS_BTC?period=1m&begin=1529337599000&end=1529423999000
+curl https://api.thinkbit.com/v2/history/millis/EOS_BTC?period=1m&begin=1529337599000&end=1529423999000
 ```
 
 响应示例：  
@@ -378,7 +378,7 @@ URI：**/v2/deal/{pair}?size={size}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/deal/EOS_BTC?size=2
+curl https://api.thinkbit.com/v2/deal/EOS_BTC?size=2
 ```
 
 响应示例：
@@ -447,7 +447,7 @@ URI：**/v2/handicap/{pair}?offset={offset}&accuracy={accuracy}&size={size}**
 
 请求示例
 ``` text
-curl https://api.thinkbit-beta.com/v2/handicap/EOS_BTC?offset=0&accuracy=1&size=5
+curl https://api.thinkbit.com/v2/handicap/EOS_BTC?offset=0&accuracy=1&size=5
 ```
 
 响应示例：
@@ -490,7 +490,7 @@ URI：**/v2/time**
 请求参数：无  
 请求示例：
 ``` text
-curl https://api.thinkbit-beta.com/v2/time
+curl https://api.thinkbit.com/v2/time
 ```
 响应示例：
 ``` javascript

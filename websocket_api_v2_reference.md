@@ -12,14 +12,14 @@
 以**Beta**环境为例，使用WebSocket连接 **/v2/ticker/EOS_BTC** 频道，例如：
 
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/ticker/EOS_BTC");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS_BTC");
 ```
 
 客户端请求为：
 
 ``` text
-GET wss://ws.thinkbit-beta.com/v2/ticker/EOS_BTC HTTP/1.1
-Host: ws.thinkbit-beta.com
+GET wss://ws.thinkbit.com/v2/ticker/EOS_BTC HTTP/1.1
+Host: ws.thinkbit.com
 Connection: Upgrade
 Pragma: no-cache
 Cache-Control: no-cache
@@ -44,13 +44,13 @@ Sec-WebSocket-Accept: ip3WBDpEnyzPMRPngEgDZgM+6lU=
 如果连接不存在的频道，服务器会响应HTTP 404状态码，例如：
 
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/unknown");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/unknown");
 ```
 
 客户端请求为：
 ``` text
-GET wss://ws.thinkbit-beta.com/v2/unknown HTTP/1.1
-Host: ws.thinkbit-beta.com
+GET wss://ws.thinkbit.com/v2/unknown HTTP/1.1
+Host: ws.thinkbit.com
 Connection: Upgrade
 Pragma: no-cache
 Cache-Control: no-cache
@@ -74,13 +74,13 @@ Content-Encoding: gzip
 
 如果连接的频道存在，但参数错误，例如交易对不存在，服务器响应后会主动断开连接，例如：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/ticker/EOS");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS");
 ```
 
 客户端请求为：
 ``` text
-GET wss://ws.thinkbit-beta.com/v2/ticker/EOS HTTP/1.1
-Host: ws.thinkbit-beta.com
+GET wss://ws.thinkbit.com/v2/ticker/EOS HTTP/1.1
+Host: ws.thinkbit.com
 Connection: Upgrade
 Pragma: no-cache
 Cache-Control: no-cache
@@ -138,7 +138,7 @@ URI：**/v2/market/history/{period}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/market/history/1m");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/history/1m");
 ```
 
 推送示例：
@@ -185,7 +185,7 @@ URI：**/v2/market/ticker**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/market/ticker");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/ticker");
 ```
 
 推送示例：
@@ -236,7 +236,7 @@ URI：**/v2/ticker/{pair}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/ticker/EOS_BTC");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS_BTC");
 ```
 
 推送示例：
@@ -286,7 +286,7 @@ URI：**/v2/history/{pair}/{period}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/history/EOS_BTC/1m");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/history/EOS_BTC/1m");
 ```
 
 推送示例：  
@@ -325,7 +325,7 @@ URI：**/v2/deal/{pair}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/deal/EOS_BTC");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/deal/EOS_BTC");
 ```
 
 推送示例：  
@@ -386,7 +386,7 @@ URI：**/v2/handicap/{pair}/{offset}/{accuracy}/{size}**
 
 连接示例
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit-beta.com/v2/handicap/EOS_BTC/0/1/5");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/handicap/EOS_BTC/0/1/5");
 ```
 
 示例：
