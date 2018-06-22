@@ -268,7 +268,7 @@ URI:**/v1/order/active**
 
 | 参数名         | 说明          | 类型  |
 | ------------- |:------------- | :----:|
-| order_id | 订单号 | 字符串 |
+| id | 订单号 | 字符串 |
 | pair | 交易对名称 | 字符串 |
 | type | 类型，market或limit | 字符串 |
 | side | 操作方向，buy或sell | 字符串 |
@@ -299,7 +299,7 @@ URI:**/v1/order/active**
 ``` javascript
 [
     {
-        "order_id": "12345678",
+        "id": "12345678",
         "pair": "EOS_ETH",
         "type": "limit",
         "side": "buy",
