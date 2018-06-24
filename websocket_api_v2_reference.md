@@ -9,16 +9,16 @@
 
 ## 连接频道
 
-以**Beta**环境为例，使用WebSocket连接 **/v2/ticker/EOS_BTC** 频道，例如：
+以**Beta**环境为例，使用WebSocket连接 **/v2/ticker/EOS_ETH** 频道，例如：
 
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS_BTC");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS_ETH");
 ```
 
 客户端请求为：
 
 ``` text
-GET wss://ws.thinkbit.com/v2/ticker/EOS_BTC HTTP/1.1
+GET wss://ws.thinkbit.com/v2/ticker/EOS_ETH HTTP/1.1
 Host: ws.thinkbit.com
 Connection: Upgrade
 Pragma: no-cache
@@ -138,43 +138,103 @@ URI：**/v2/market/history/{period}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/history/1m");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/history/1d");
 ```
 
 推送示例：
 ``` javascript
 {
-    "code":0,
-    "data":[
+    "code": 0,
+    "data": [
         {
-            "time":1528986000000,   // 时间，单位毫秒  
-            "values":[
-                "0.00195183",       // 起始价
-                "0.00195183",       // 结束价
-                "0.00195183",       // 最低价
-                "0.00195183",       // 最高价
-                "0",                // 成交量
-                "0",                // 成交额
-                "0.00195183",       // 上一周期结束价
-                "0",                // 成交笔数
-                "8.33"              // 现量
-            ],
-            "pair":"EOS_BTC"        // 交易对名称
+            "time": 1529798400000,  // 时间，单位毫秒  
+            "pair": "ETH_BTC",
+            "values": [
+                "0.076973",         // 起始价
+                "0.076838",         // 结束价
+                "0.07606",          // 最低价
+                "0.077378",         // 最高价
+                "27.3411",          // 成交量
+                "2.1000977805",     // 成交额
+                "0.076973",         // 上一周期结束价
+                "121",              // 成交笔数
+                "0.205"             // 现量
+            ]
         },
         {
-            "time":1528986000000,
-            "values":[
-                "0.08019",
-                "0.08019",
-                "0.08019",
-                "0.08019",
-                "0",
-                "0",
-                "0.08019",
-                "0",
-                "111.3"
-            ],
-            "pair":"TB_USDT"
+            "time": 1529798400000,
+            "pair": "EOS_ETH",
+            "values": [
+                "0.017866",
+                "0.017433",
+                "0.017178",
+                "0.018546",
+                "2013.0353",
+                "35.5771107184",
+                "0.017866",
+                "123",
+                "18.4377"
+            ]
+        },
+        {
+            "time": 1529798400000,
+            "pair": "EOS_ETH",
+            "values": [
+                "0.001372",
+                "0.00135",
+                "0.001346",
+                "0.001386",
+                "2446.2574",
+                "3.3256018155",
+                "0.001372",
+                "128",
+                "20.1341"
+            ]
+        },
+        {
+            "time": 1529798400000,
+            "pair": "EOS_USDT",
+            "values": [
+                "8.4371",
+                "8.2357",
+                "8.1938",
+                "8.5026",
+                "2681.5773",
+                "22255.92854128",
+                "8.4371",
+                "126",
+                "18.2521"
+            ]
+        },
+        {
+            "time": 1529798400000,
+            "pair": "BTC_USDT",
+            "values": [
+                "6136.14",
+                "6072.41",
+                "5937.46",
+                "6210.94",
+                "3.7433",
+                "22847.165608",
+                "6136.14",
+                "134",
+                "0.0267"
+            ]
+        },
+        {
+            "time": 1529798400000,
+            "pair": "ETH_USDT",
+            "values": [
+                "473.25",
+                "465.78",
+                "463.37",
+                "475.6",
+                "55.9782",
+                "26252.350092",
+                "473.25",
+                "128",
+                "0.4091"
+            ]
         }
     ]
 }
@@ -191,35 +251,91 @@ var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/ticker");
 推送示例：
 ``` javascript
 {
-    "code":0,
-    "data":[
+    "code": 0,
+    "data": [
         {
-            "time":1528986763185,           // 时间，单位毫秒
-            "volume_current":"8.33",        // 现量
-            "volume_24h":"0",               // 24小时成交量
-            "increment_24h":"0",            // 24小时价格变化量
-            "highest_24h":"0.00195183",     // 24小时最高价
-            "lowest_24h":"0.00195183",      // 24小时最低价
-            "lowest_ask":"0.00238328",      // 卖一价
-            "lowest_ask_amount":"0.1",      // 卖一量
-            "highest_bid":"0.00195608",     // 买一价
-            "highest_bid_amount":"17.86",   // 买一量
-            "current":"0.00195183",         // 现价
-            "pair":"EOS_BTC"                // 交易对名称
+            "time": 1529807329418,          // 时间，单位毫秒
+            "pair": "ETH_BTC",              // 交易对名称
+            "current": "0.076633",          // 现价
+            "volume_current": "0.2152",     // 现量
+            "increment_24h": "0.000025",    // 24小时价格变化量
+            "highest_24h": "0.077642",      // 24小时最高价
+            "lowest_24h": "0.075476",       // 24小时最低价
+            "volume_24h": "257.1598",       // 24小时成交量
+            "highest_bid": "0.076441",      // 买一价
+            "highest_bid_amount": "0.1",    // 买一量
+            "lowest_ask": "0.076968",       // 卖一价
+            "lowest_ask_amount": "0.1"      // 卖一量
         },
         {
-            "time":1528986763995,
-            "volume_current":"111.3",
-            "volume_24h":"0",
-            "increment_24h":"0",
-            "highest_24h":"0.08019",
-            "lowest_24h":"0.08019",
-            "lowest_ask":"0",
-            "lowest_ask_amount":"0",
-            "highest_bid":"0",
-            "highest_bid_amount":"0",
-            "current":"0.08019",
-            "pair":"TB_USDT"
+            "time": 1529807329623,
+            "pair": "EOS_ETH",
+            "current": "0.017761",
+            "volume_current": "17.8058",
+            "increment_24h": "-0.00071",
+            "highest_24h": "0.019542",
+            "lowest_24h": "0.01707",
+            "volume_24h": "18586.574699999997",
+            "highest_bid": "0.017561",
+            "highest_bid_amount": "7.75",
+            "lowest_ask": "0.017704",
+            "lowest_ask_amount": "7.68"
+        },
+        {
+            "time": 1529807329504,
+            "pair": "EOS_ETH",
+            "current": "0.001353",
+            "volume_current": "38.4417",
+            "increment_24h": "-0.000072",
+            "highest_24h": "0.001459",
+            "lowest_24h": "0.001343",
+            "volume_24h": "21542.515100000004",
+            "highest_bid": "0.001346",
+            "highest_bid_amount": "4.9",
+            "lowest_ask": "0.001367",
+            "lowest_ask_amount": "2.28"
+        },
+        {
+            "time": 1529807329433,
+            "pair": "EOS_USDT",
+            "current": "8.2242",
+            "volume_current": "18.0377",
+            "increment_24h": "-0.5917",
+            "highest_24h": "8.8159",
+            "lowest_24h": "8.11",
+            "volume_24h": "25004.455800000003",
+            "highest_bid": "8.2006",
+            "highest_bid_amount": "7.66",
+            "lowest_ask": "8.2936",
+            "lowest_ask_amount": "7.69"
+        },
+        {
+            "time": 1529807329458,
+            "pair": "BTC_USDT",
+            "current": "6106.15",
+            "volume_current": "0.0255",
+            "increment_24h": "-10.59",
+            "highest_24h": "6258.91",
+            "lowest_24h": "5932.75",
+            "volume_24h": "31.441700000000004",
+            "highest_bid": "6028.13",
+            "highest_bid_amount": "0.0518",
+            "lowest_ask": "6137.7",
+            "lowest_ask_amount": "0.2026"
+        },
+        {
+            "time": 1529807329853,
+            "pair": "ETH_USDT",
+            "current": "467.83",
+            "volume_current": "0.4279",
+            "increment_24h": "-3.41",
+            "highest_24h": "480.42",
+            "lowest_24h": "449.2",
+            "volume_24h": "511.4161000000001",
+            "highest_bid": "465.94",
+            "highest_bid_amount": "0.095",
+            "lowest_ask": "469.14",
+            "lowest_ask_amount": "0.098"
         }
     ]
 }
@@ -236,26 +352,26 @@ URI：**/v2/ticker/{pair}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS_BTC");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/ticker/EOS_ETH");
 ```
 
 推送示例：
 ``` javascript
 {
-    "code":0,
-    "data":{
-        "time":1528984385184,           // 时间，单位毫秒
-        "volume_current":"8.33",        // 现量
-        "volume_24h":"0",               // 24小时成交量
-        "increment_24h":"0",            // 24小时价格变化量
-        "highest_24h":"0.00195183",     // 24小时最高价
-        "lowest_24h":"0.00195183",      // 24小时最低价
-        "current":"0.00195183",         // 现价
-        "highest_bid":"0.00195564",     // 买一价
-        "highest_bid_amount":"12.39",   // 买一量
-        "lowest_ask":"0.00238328",      // 卖一价
-        "lowest_ask_amount":"0.1",      // 卖一量
-        "pair":"EOS_BTC"                // 交易对名称
+    "code": 0,
+    "data": {
+        "time": 1529808143623,                  // 时间，单位毫秒
+        "pair": "EOS_ETH",                      // 交易对名称
+        "current": "0.017761",                  // 现价
+        "volume_current": "17.8058",            // 现量
+        "increment_24h": "-0.00071",            // 24小时价格变化量
+        "highest_24h": "0.019542",              // 24小时最高价
+        "lowest_24h": "0.01707",                // 24小时最低价
+        "volume_24h": "18586.574699999997",     // 24小时成交量
+        "highest_bid": "0.017106",              // 买一价
+        "highest_bid_amount": "28.83",          // 买一量
+        "lowest_ask": "0.017692",               // 卖一价
+        "lowest_ask_amount": "7.99"             // 卖一量
     }
 }
 ```
@@ -286,7 +402,7 @@ URI：**/v2/history/{pair}/{period}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/history/EOS_BTC/1m");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/history/EOS_ETH/1m");
 ```
 
 推送示例：  
@@ -296,19 +412,19 @@ var socket = new WebSocket("wss://ws.thinkbit.com/v2/history/EOS_BTC/1m");
     "code": 0,
     "data": [
         {
-            "time":1528978140000,   // 时间，单位毫秒
-            "values":[
-                "0.00195183",       // 起始价
-                "0.00195183",       // 结束价
-                "0.00195183",       // 最低价
-                "0.00195183",       // 最高价
+            "time": 1529808300000,  // 时间，单位毫秒
+            "pair": "EOS_ETH",      // 交易对名称
+            "values": [
+                "0.017436",         // 起始价
+                "0.017436",         // 结束价
+                "0.017436",         // 最低价
+                "0.017436",         // 最高价
                 "0",                // 成交量
                 "0",                // 成交额
-                "0.00195183",       // 上一周期结束价
+                "0.017436",         // 上一周期结束价
                 "0",                // 成交笔数
-                "8.33"              // 现量
-            ],
-            "pair":"EOS_BTC"         // 交易对名称
+                "17.5732"           // 现量
+            ]
         }
     ]
 }
@@ -325,7 +441,7 @@ URI：**/v2/deal/{pair}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/deal/EOS_BTC");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/deal/EOS_ETH");
 ```
 
 推送示例：  
@@ -335,14 +451,21 @@ var socket = new WebSocket("wss://ws.thinkbit.com/v2/deal/EOS_BTC");
     "code": 0,
     "data": [        
         {
-            "time":1528702831487,   // 时间，单位毫秒
-            "values":[
-                "0.00195183",       // 成交价
-                "8.33"              // 成交量
-            ],
-            "side":"sell"           // 成交方向
+            "time": 1529811082258,  // 时间，单位毫秒
+            "side": "buy",          // 成交方向
+            "values": [
+                "0.017262",         // 成交价
+                "16.1633"           // 成交量
+            ]
         },
-        {"time":1528696965362,"values":["0.00194654","2.41"],"side":"sell"}
+        {
+            "time": 1529811012254,
+            "side": "sell",
+            "values": [
+                "0.017277",
+                "15.1537"
+            ]
+        }
     ]
 }
 ```
@@ -386,37 +509,77 @@ URI：**/v2/handicap/{pair}/{offset}/{accuracy}/{size}**
 
 连接示例
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/handicap/EOS_BTC/0/1/5");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/handicap/EOS_ETH/0/1/5");
 ```
 
 示例：
 ``` javascript
 {
-    "code":0,
-    "data":{
-        "asks":[
+    "code": 0,
+    "data": {
+        "asks": [
             {
-                "values":[
-                    "0.00241296",   // 卖价
-                    "0.1"           // 卖量
+                "values": [
+                    "0.017409", // 卖价
+                    "7.96"      // 卖量
                 ]
             },
-            {"values":["0.00241235","0.2"]},
-            {"values":["0.00241082","0.1"]},
-            {"values":["0.00241067","0.11"]},
-            {"values":["0.00241052","0.1"]}
+            {
+                "values": [
+                    "0.017481",
+                    "40"
+                ]
+            },
+            {
+                "values": [
+                    "0.017535",
+                    "23.39"
+                ]
+            },
+            {
+                "values": [
+                    "0.017562",
+                    "9.84"
+                ]
+            },
+            {
+                "values": [
+                    "0.019102",
+                    "17.74"
+                ]
+            }
         ],
-        "bids":[
+        "bids": [
             {
-                "values":[
-                    "0.00073762",   // 买价
-                    "0.1"           // 买量
+                "values": [
+                    "0.017021", // 买价
+                    "6.81"      // 买量
                 ]
             },
-            {"values":["0.00073767","0.1"]},
-            {"values":["0.00073818","0.1"]},
-            {"values":["0.00073889","0.1"]},
-            {"values":["0.00073912","0.1"]}
+            {
+                "values": [
+                    "0.0169",
+                    "2.01"
+                ]
+            },
+            {
+                "values": [
+                    "0.016827",
+                    "71.92"
+                ]
+            },
+            {
+                "values": [
+                    "0.01631",
+                    "108.5"
+                ]
+            },
+            {
+                "values": [
+                    "0.015604",
+                    "62.15"
+                ]
+            }
         ]
     }
 }
