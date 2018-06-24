@@ -628,7 +628,7 @@ URI：**/v2/deal/{pair}?size={size}**
 
 请求示例：
 ``` text
-curl https://api.thinkbit.com/v2/deal/EOS_BTC?size=2
+curl https://api.thinkbit.com/v2/deal/EOS_ETH?size=2
 ```
 
 响应示例：
