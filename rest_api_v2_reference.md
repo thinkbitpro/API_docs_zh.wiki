@@ -132,7 +132,7 @@ curl https://api.thinkbit.com/v2/market/history?period=1d
         },
         {
             "time": 1529798400000,
-            "pair": "EOS_BTC",
+            "pair": "EOS_ETH",
             "values": [
                 "0.001372",
                 "0.00135",
@@ -237,7 +237,7 @@ curl https://api.thinkbit.com/v2/market/ticker
         },
         {
             "time": 1529807329504,
-            "pair": "EOS_BTC",
+            "pair": "EOS_ETH",
             "current": "0.001353",
             "volume_current": "38.4417",
             "increment_24h": "-0.000072",
@@ -696,7 +696,7 @@ URI：**/v2/handicap/{pair}?offset={offset}&accuracy={accuracy}&size={size}**
 
 请求示例
 ``` text
-curl https://api.thinkbit.com/v2/handicap/EOS_BTC?offset=0&accuracy=1&size=5
+curl https://api.thinkbit.com/v2/handicap/EOS_ETH?offset=0&accuracy=1&size=5
 ```
 
 响应示例：
