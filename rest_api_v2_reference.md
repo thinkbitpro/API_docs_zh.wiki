@@ -132,7 +132,7 @@ curl https://api.thinkbit.com/v2/market/history?period=1d
         },
         {
             "time": 1529798400000,
-            "pair": "EOS_ETH",
+            "pair": "EOS_BTC",
             "values": [
                 "0.001372",
                 "0.00135",
@@ -237,7 +237,7 @@ curl https://api.thinkbit.com/v2/market/ticker
         },
         {
             "time": 1529807329504,
-            "pair": "EOS_ETH",
+            "pair": "EOS_BTC",
             "current": "0.001353",
             "volume_current": "38.4417",
             "increment_24h": "-0.000072",
