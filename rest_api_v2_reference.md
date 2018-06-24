@@ -468,7 +468,7 @@ URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**
 
 请求示例：
 ``` text
-curl hhttps://api.thinkbit.com/v2/history/millis/EOS_ETH?period=1d&begin=1528992000000&end=1529769600000
+curl https://api.thinkbit.com/v2/history/millis/EOS_ETH?period=1d&begin=1528992000000&end=1529769600000
 ```
 
 响应示例：  
