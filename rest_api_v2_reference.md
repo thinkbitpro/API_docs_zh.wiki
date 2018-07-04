@@ -74,9 +74,8 @@
 ## 路径  
 
 ### 全部交易品种数据
-URI：**/v2/market/pairs**
+URI：**/v2/market/pairs**  
 请求方式：**GET**  
-
 请求示例：
 ``` text
 curl https://api.thinkbit.com/v2/market/pairs
