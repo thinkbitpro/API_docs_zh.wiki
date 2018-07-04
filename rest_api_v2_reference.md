@@ -91,11 +91,7 @@ curl https://api.thinkbit.com/v2/market/pairs
         "EOS_BTC",
         "EOS_USDT",
         "BTC_USDT",
-        "ETH_USDT",
-        "IOST_USDT",
-        "IOST_ETH",
-        "EOS_RAM",
-        "EOSRAM_EOS"
+        "ETH_USDT"
     ]
 }
 ```
