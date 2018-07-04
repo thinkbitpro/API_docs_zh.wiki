@@ -71,14 +71,45 @@
 }
 ```
 
-## 路径
+## 路径  
+
+### 全部交易对
+URI：**/v2/market/pairs**
+请求方式：**GET**  
+
+请求示例：
+``` text
+curl https://api.thinkbit.com/v2/market/pairs
+```
+
+响应示例：
+``` javascript
+{
+    "code": 0,
+    "data": [
+        "ETH_BTC",
+        "EOS_ETH",
+        "EOS_BTC",
+        "EOS_USDT",
+        "BTC_USDT",
+        "ETH_USDT",
+        "IOST_USDT",
+        "IOST_ETH",
+        "EOS_RAM",
+        "EOSRAM_EOS"
+    ]
+}
+```
 
 ### 大盘周期数据
-URI：**/v2/market/history?period={period}**  
+URI：**/v2/market/history?period={period}&pairs={pairs}**  
+请求方式：**GET**  
+请求参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
 | ------------- |:------------- | :-----| :-----:|
 | period | 字符串 | 行情周期 | 是 |
+| pairs | 字符串 | 指定交易对，以逗号分割 | 否 |
 
 #### 周期参数(**period**)
 
@@ -90,7 +121,8 @@ URI：**/v2/market/history?period={period}**
 |  30m  | 三十分钟 |  6h   |  六小时  |
 |       |         |  12h  | 十二小时 |
 
-请求示例：
+请求示例：  
+不传递**pairs**参数
 ``` text
 curl https://api.thinkbit.com/v2/market/history?period=1d
 ```
@@ -194,10 +226,62 @@ curl https://api.thinkbit.com/v2/market/history?period=1d
 }
 ```
 
+请求示例：  
+传递**pairs**参数，并传递一个不存在的交易对
+``` text
+curl https://api.thinkbit.com/v2/market/history?pairs=ETH_BTC,EOS_BTC,UNKNOWN&period=1d
+```
+
+响应示例：
+``` javascript
+{
+    "code": 0,
+    "data": [
+        {
+            "time": 1529798400000,  // 时间，单位毫秒  
+            "pair": "ETH_BTC",
+            "values": [
+                "0.076973",         // 起始价
+                "0.076838",         // 结束价
+                "0.07606",          // 最低价
+                "0.077378",         // 最高价
+                "27.3411",          // 成交量
+                "2.1000977805",     // 成交额
+                "0.076973",         // 上一周期结束价
+                "121",              // 成交笔数
+                "0.205"             // 现量
+            ]
+        },
+        {
+            "time": 1529798400000,
+            "pair": "EOS_BTC",
+            "values": [
+                "0.001372",
+                "0.00135",
+                "0.001346",
+                "0.001386",
+                "2446.2574",
+                "3.3256018155",
+                "0.001372",
+                "128",
+                "20.1341"
+            ]
+        }
+    ]
+}
+```
+
 ### 大盘报价数据
 URI：**/v2/market/ticker**  
+请求方式：**GET**  
+请求参数：
 
-请求示例：
+| 参数名         | 类型        | 说明 | 是否必需 |
+| ------------- |:------------- | :-----| :-----:|
+| pairs | 字符串 | 指定交易对，以逗号分割 | 否 |
+
+请求示例：  
+不传递**pair**参数
 ``` text
 curl https://api.thinkbit.com/v2/market/ticker
 ```
@@ -290,6 +374,49 @@ curl https://api.thinkbit.com/v2/market/ticker
             "highest_bid_amount": "0.095",
             "lowest_ask": "469.14",
             "lowest_ask_amount": "0.098"
+        }
+    ]
+}
+```
+
+请求示例：  
+传递**pair**参数，并传递一个不存在的交易对
+``` text
+curl https://api.thinkbit.com/v2/market/ticker?pairs=ETH_BTC,EOS_BTC,UNKNOWN
+```
+
+响应示例：
+``` javascript
+{
+    "code": 0,
+    "data": [
+        {
+            "time": 1529807329418,          // 时间，单位毫秒
+            "pair": "ETH_BTC",              // 交易对名称
+            "current": "0.076633",          // 现价
+            "volume_current": "0.2152",     // 现量
+            "increment_24h": "0.000025",    // 24小时价格变化量
+            "highest_24h": "0.077642",      // 24小时最高价
+            "lowest_24h": "0.075476",       // 24小时最低价
+            "volume_24h": "257.1598",       // 24小时成交量
+            "highest_bid": "0.076441",      // 买一价
+            "highest_bid_amount": "0.1",    // 买一量
+            "lowest_ask": "0.076968",       // 卖一价
+            "lowest_ask_amount": "0.1"      // 卖一量
+        },
+        {
+            "time": 1529807329504,
+            "pair": "EOS_BTC",
+            "current": "0.001353",
+            "volume_current": "38.4417",
+            "increment_24h": "-0.000072",
+            "highest_24h": "0.001459",
+            "lowest_24h": "0.001343",
+            "volume_24h": "21542.515100000004",
+            "highest_bid": "0.001346",
+            "highest_bid_amount": "4.9",
+            "lowest_ask": "0.001367",
+            "lowest_ask_amount": "2.28"
         }
     ]
 }
