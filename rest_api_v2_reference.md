@@ -287,88 +287,94 @@ curl https://api.thinkbit.com/v2/market/ticker
     "code": 0,
     "data": [
         {
-            "time": 1529807329418,          // 时间，单位毫秒
-            "pair": "ETH_BTC",              // 交易对名称
-            "current": "0.076633",          // 现价
-            "volume_current": "0.2152",     // 现量
-            "increment_24h": "0.000025",    // 24小时价格变化量
-            "highest_24h": "0.077642",      // 24小时最高价
-            "lowest_24h": "0.075476",       // 24小时最低价
-            "volume_24h": "257.1598",       // 24小时成交量
-            "highest_bid": "0.076441",      // 买一价
-            "highest_bid_amount": "0.1",    // 买一量
-            "lowest_ask": "0.076968",       // 卖一价
-            "lowest_ask_amount": "0.1"      // 卖一量
+            "time": 1530862375429,                  // 时间，单位毫秒
+            "pair": "ETH_BTC",                      // 交易对名称
+            "current": "0.070269",                  // 现价
+            "volume_current": "0.2399",             // 现量
+            "increment_24h": "-0.001124",           // 24小时价格变化量
+            "highest_24h": "0.072012",              // 24小时最高价
+            "lowest_24h": "0.070082",               // 24小时最低价
+            "volume_24h": "222.45380000000003",     // 24小时成交量
+            "highest_bid": "0.069891",              // 买一价
+            "highest_bid_amount": "0.1",            // 买一量
+            "lowest_ask": "0.070642",               // 卖一价
+            "lowest_ask_amount": "0.1",             // 卖一量
+            "change_24h": "-1.5744"                 // 24小时涨跌幅，百分比
         },
         {
-            "time": 1529807329623,
+            "time": 1530862374942,
             "pair": "EOS_ETH",
-            "current": "0.017761",
-            "volume_current": "17.8058",
-            "increment_24h": "-0.00071",
-            "highest_24h": "0.019542",
-            "lowest_24h": "0.01707",
-            "volume_24h": "18586.574699999997",
-            "highest_bid": "0.017561",
-            "highest_bid_amount": "7.75",
-            "lowest_ask": "0.017704",
-            "lowest_ask_amount": "7.68"
+            "current": "0.018232",
+            "volume_current": "29.6759",
+            "increment_24h": "-0.000795",
+            "highest_24h": "0.019975",
+            "lowest_24h": "0.017696",
+            "volume_24h": "27341.4681",
+            "highest_bid": "0.017182",
+            "highest_bid_amount": "9.33",
+            "lowest_ask": "0.018661",
+            "lowest_ask_amount": "30.15",
+            "change_24h": "-4.1783"
         },
         {
-            "time": 1529807329504,
+            "time": 1530862375218,
             "pair": "EOS_BTC",
-            "current": "0.001353",
-            "volume_current": "38.4417",
-            "increment_24h": "-0.000072",
-            "highest_24h": "0.001459",
-            "lowest_24h": "0.001343",
-            "volume_24h": "21542.515100000004",
-            "highest_bid": "0.001346",
-            "highest_bid_amount": "4.9",
-            "lowest_ask": "0.001367",
-            "lowest_ask_amount": "2.28"
+            "current": "0.001289",
+            "volume_current": "17.0712",
+            "increment_24h": "-0.000074",
+            "highest_24h": "0.001379",
+            "lowest_24h": "0.001284",
+            "volume_24h": "20040.206399999995",
+            "highest_bid": "0.001277",
+            "highest_bid_amount": "4.85",
+            "lowest_ask": "0.001305",
+            "lowest_ask_amount": "4.89",
+            "change_24h": "-5.4292"
         },
         {
-            "time": 1529807329433,
+            "time": 1530862375103,
             "pair": "EOS_USDT",
-            "current": "8.2242",
-            "volume_current": "18.0377",
-            "increment_24h": "-0.5917",
-            "highest_24h": "8.8159",
-            "lowest_24h": "8.11",
-            "volume_24h": "25004.455800000003",
-            "highest_bid": "8.2006",
+            "current": "8.3349",
+            "volume_current": "43.1394",
+            "increment_24h": "-0.633",
+            "highest_24h": "9.1656",
+            "lowest_24h": "8.3123",
+            "volume_24h": "46383.8888",
+            "highest_bid": "8.2472",
             "highest_bid_amount": "7.66",
-            "lowest_ask": "8.2936",
-            "lowest_ask_amount": "7.69"
+            "lowest_ask": "8.4231",
+            "lowest_ask_amount": "7.76",
+            "change_24h": "-7.0585"
         },
         {
-            "time": 1529807329458,
+            "time": 1530862375228,
             "pair": "BTC_USDT",
-            "current": "6106.15",
-            "volume_current": "0.0255",
-            "increment_24h": "-10.59",
-            "highest_24h": "6258.91",
-            "lowest_24h": "5932.75",
-            "volume_24h": "31.441700000000004",
-            "highest_bid": "6028.13",
-            "highest_bid_amount": "0.0518",
-            "lowest_ask": "6137.7",
-            "lowest_ask_amount": "0.2026"
+            "current": "6460.67",
+            "volume_current": "0.06",
+            "increment_24h": "-176.13",
+            "highest_24h": "6812.95",
+            "lowest_24h": "5922.07",
+            "volume_24h": "59.355399999999996",
+            "highest_bid": "6425.71",
+            "highest_bid_amount": "0.0985",
+            "lowest_ask": "6492.45",
+            "lowest_ask_amount": "0.0971",
+            "change_24h": "-2.6538"
         },
         {
-            "time": 1529807329853,
+            "time": 1530862374902,
             "pair": "ETH_USDT",
-            "current": "467.83",
-            "volume_current": "0.4279",
-            "increment_24h": "-3.41",
-            "highest_24h": "480.42",
-            "lowest_24h": "449.2",
-            "volume_24h": "511.4161000000001",
-            "highest_bid": "465.94",
-            "highest_bid_amount": "0.095",
-            "lowest_ask": "469.14",
-            "lowest_ask_amount": "0.098"
+            "current": "453.87",
+            "volume_current": "0.9173",
+            "increment_24h": "-16.49",
+            "highest_24h": "478.88",
+            "lowest_24h": "452",
+            "volume_24h": "494.0506",
+            "highest_bid": "451.62",
+            "highest_bid_amount": "0.098",
+            "lowest_ask": "456.42",
+            "lowest_ask_amount": "0.097",
+            "change_24h": "-3.5058"
         }
     ]
 }
@@ -386,32 +392,34 @@ curl https://api.thinkbit.com/v2/market/ticker?pairs=ETH_BTC,EOS_BTC,UNKNOWN
     "code": 0,
     "data": [
         {
-            "time": 1529807329418,          // 时间，单位毫秒
-            "pair": "ETH_BTC",              // 交易对名称
-            "current": "0.076633",          // 现价
-            "volume_current": "0.2152",     // 现量
-            "increment_24h": "0.000025",    // 24小时价格变化量
-            "highest_24h": "0.077642",      // 24小时最高价
-            "lowest_24h": "0.075476",       // 24小时最低价
-            "volume_24h": "257.1598",       // 24小时成交量
-            "highest_bid": "0.076441",      // 买一价
-            "highest_bid_amount": "0.1",    // 买一量
-            "lowest_ask": "0.076968",       // 卖一价
-            "lowest_ask_amount": "0.1"      // 卖一量
+            "time": 1530862375429,                  // 时间，单位毫秒
+            "pair": "ETH_BTC",                      // 交易对名称
+            "current": "0.070269",                  // 现价
+            "volume_current": "0.2399",             // 现量
+            "increment_24h": "-0.001124",           // 24小时价格变化量
+            "highest_24h": "0.072012",              // 24小时最高价
+            "lowest_24h": "0.070082",               // 24小时最低价
+            "volume_24h": "222.45380000000003",     // 24小时成交量
+            "highest_bid": "0.069891",              // 买一价
+            "highest_bid_amount": "0.1",            // 买一量
+            "lowest_ask": "0.070642",               // 卖一价
+            "lowest_ask_amount": "0.1",             // 卖一量
+            "change_24h": "-1.5744"                 // 24小时涨跌幅，百分比
         },
         {
-            "time": 1529807329504,
+            "time": 1530862375218,
             "pair": "EOS_BTC",
-            "current": "0.001353",
-            "volume_current": "38.4417",
-            "increment_24h": "-0.000072",
-            "highest_24h": "0.001459",
-            "lowest_24h": "0.001343",
-            "volume_24h": "21542.515100000004",
-            "highest_bid": "0.001346",
-            "highest_bid_amount": "4.9",
-            "lowest_ask": "0.001367",
-            "lowest_ask_amount": "2.28"
+            "current": "0.001289",
+            "volume_current": "17.0712",
+            "increment_24h": "-0.000074",
+            "highest_24h": "0.001379",
+            "lowest_24h": "0.001284",
+            "volume_24h": "20040.206399999995",
+            "highest_bid": "0.001277",
+            "highest_bid_amount": "4.85",
+            "lowest_ask": "0.001305",
+            "lowest_ask_amount": "4.89",
+            "change_24h": "-5.4292"
         }
     ]
 }
@@ -434,6 +442,25 @@ curl https://api.thinkbit.com/v2/ticker/EOS_ETH
 
 响应示例：
 ``` javascript
+{
+    "code": 0,
+    "data": {
+        "time": 1530862637941,                  // 时间，单位毫秒
+        "pair": "EOS_ETH",                      // 交易对名称
+        "current": "0.018365",                  // 现价
+        "volume_current": "0",                  // 现量
+        "increment_24h": "-0.00066",            // 24小时价格变化量
+        "highest_24h": "0.019975",              // 24小时最高价
+        "lowest_24h": "0.017568",               // 24小时最低价
+        "volume_24h": "27323.188299999998",     // 24小时成交量
+        "highest_bid": "0.018019",              // 买一价
+        "highest_bid_amount": "68.55",          // 买一量
+        "lowest_ask": "0.018715",               // 卖一价
+        "lowest_ask_amount": "52.99",           // 卖一量
+        "change_24h": "-3.4691"                 // 24小时涨跌幅，百分比
+    }
+}
+
 {
     "code": 0,
     "data": {
