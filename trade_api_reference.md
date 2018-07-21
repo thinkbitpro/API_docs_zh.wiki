@@ -144,7 +144,7 @@ URI:**/v1/order/create**
 | side | 订单方向，buy、BUY为买单，sell、SELL为卖单 | 字符串 | 是 |
 | price | 报价 | 浮点型，当type为market时可以不传递本参数 | 由type决定 |
 | amount | 报量 | 浮点型 | 是 |
-| make_only | 是否为MakeOnly单 | 布尔值 true、false | 否 |
+| post_only | 是否为PostOnly单 | 布尔值 true、false | 否 |
 
 响应消息体： 
 
