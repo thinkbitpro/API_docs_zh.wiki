@@ -7,6 +7,9 @@
 + [账户API](https://github.com/thinkbitpro/API_docs_zh/wiki/trade_api_reference#账户服务)
 + [订单API](https://github.com/thinkbitpro/API_docs_zh/wiki/trade_api_reference#订单服务)
 
+## 交易 API 示例
++ [Python](https://github.com/thinkbitpro/API_python_example)
+
 # 行情 API v2
 ## REST API
 + [REST简介](https://github.com/thinkbitpro/API_docs_zh/wiki/rest_api_v2_reference#REST简介)
