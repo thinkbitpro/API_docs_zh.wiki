@@ -1,4 +1,4 @@
-# REST API 参考 v2
+/market/histories# REST API 参考 v2
 
 ## REST简介
 
@@ -97,7 +97,7 @@ curl https://api.thinkbit.com/v2/market/pairs
 ```
 
 ### 大盘周期数据
-URI：**/v2/market/history?period={period}&pairs={pairs}**  
+URI：**/v2/market/histories?period={period}&pairs={pairs}**  
 请求方式：**GET**  
 请求参数：
 
@@ -119,7 +119,7 @@ URI：**/v2/market/history?period={period}&pairs={pairs}**
 请求示例：  
 不传递**pairs**参数
 ``` text
-curl https://api.thinkbit.com/v2/market/history?period=1d
+curl https://api.thinkbit.com/v2/market/histories?period=1d
 ```
 
 响应示例：
@@ -267,7 +267,7 @@ curl https://api.thinkbit.com/v2/market/history?pairs=ETH_BTC,EOS_BTC,UNKNOWN&pe
 ```
 
 ### 大盘报价数据
-URI：**/v2/market/ticker**  
+URI：**/v2/market/tickers**  
 请求方式：**GET**  
 请求参数：
 
@@ -278,7 +278,7 @@ URI：**/v2/market/ticker**
 请求示例：  
 不传递**pair**参数
 ``` text
-curl https://api.thinkbit.com/v2/market/ticker
+curl https://api.thinkbit.com/v2/market/tickers
 ```
 
 响应示例：
@@ -383,7 +383,7 @@ curl https://api.thinkbit.com/v2/market/ticker
 请求示例：  
 传递**pair**参数，并传递一个不存在的交易对
 ``` text
-curl https://api.thinkbit.com/v2/market/ticker?pairs=ETH_BTC,EOS_BTC,UNKNOWN
+curl https://api.thinkbit.com/v2/market/tickers?pairs=ETH_BTC,EOS_BTC,UNKNOWN
 ```
 
 响应示例：
@@ -791,7 +791,7 @@ curl https://api.thinkbit.com/v2/deal/EOS_ETH?size=2
 
 ### 订单数据
 
-URI：**/v2/handicap/{pair}?offset={offset}&accuracy={accuracy}&size={size}**  
+URI：**/v2/orderbook/{pair}?offset={offset}&accuracy={accuracy}&size={size}**  
 请求方式：**GET**  
 参数：
 
@@ -827,7 +827,7 @@ URI：**/v2/handicap/{pair}?offset={offset}&accuracy={accuracy}&size={size}**
 
 请求示例
 ``` text
-curl https://api.thinkbit.com/v2/handicap/EOS_ETH?offset=0&accuracy=1&size=5
+curl https://api.thinkbit.com/v2/orderbook/EOS_ETH?offset=0&accuracy=1&size=5
 ```
 
 响应示例：

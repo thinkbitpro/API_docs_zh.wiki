@@ -120,7 +120,7 @@ Sec-WebSocket-Accept: 4RdyPxpw7+pNAG6bpU5l/gwSIEY=
 ## 公共频道
 
 ### 大盘周期频道
-URI：**/v2/market/history/{period}**  
+URI：**/v2/market/histories/{period}**  
 
 | 参数名         | 类型        | 说明 | 是否必需 |
 | ------------- |:------------- | :-----| :-----:|
@@ -138,7 +138,7 @@ URI：**/v2/market/history/{period}**
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/history/1d");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/histories/1d");
 ```
 
 推送示例：
@@ -241,11 +241,11 @@ var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/history/1d");
 ```
 
 ### 大盘报价频道
-URI：**/v2/market/ticker**  
+URI：**/v2/market/tickers**  
 
 连接示例：
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/ticker");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/market/tickers");
 ```
 
 推送示例：
