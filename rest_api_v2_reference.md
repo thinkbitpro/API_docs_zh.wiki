@@ -460,24 +460,6 @@ curl https://api.thinkbit.com/v2/ticker/EOS_ETH
         "change_24h": "-3.4691"                 // 24小时涨跌幅，百分比
     }
 }
-
-{
-    "code": 0,
-    "data": {
-        "time": 1529808143623,                  // 时间，单位毫秒
-        "pair": "EOS_ETH",                      // 交易对名称
-        "current": "0.017761",                  // 现价
-        "volume_current": "17.8058",            // 现量
-        "increment_24h": "-0.00071",            // 24小时价格变化量
-        "highest_24h": "0.019542",              // 24小时最高价
-        "lowest_24h": "0.01707",                // 24小时最低价
-        "volume_24h": "18586.574699999997",     // 24小时成交量
-        "highest_bid": "0.017106",              // 买一价
-        "highest_bid_amount": "28.83",          // 买一量
-        "lowest_ask": "0.017692",               // 卖一价
-        "lowest_ask_amount": "7.99"             // 卖一量
-    }
-}
 ```
 
 ### 周期数据
@@ -922,7 +904,7 @@ curl https://api.thinkbit.com/v2/handicap/EOS_ETH?offset=0&accuracy=1&size=5
 ```
 
 ### 获取服务器时间
-  
+
 URI：**/v2/time**  
 请求方式：**GET**  
 请求参数：无  
