@@ -474,7 +474,7 @@ var socket = new WebSocket("wss://ws.thinkbit.com/v2/deal/EOS_ETH");
 
 ### 订单频道
 
-URI：**/v2/handicap/{pair}/{offset}/{accuracy}/{size}**  
+URI：**/v2/orderbook/{pair}/{offset}/{accuracy}/{size}**  
 参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
@@ -509,7 +509,7 @@ URI：**/v2/handicap/{pair}/{offset}/{accuracy}/{size}**
 
 连接示例
 ``` javascript
-var socket = new WebSocket("wss://ws.thinkbit.com/v2/handicap/EOS_ETH/0/1/5");
+var socket = new WebSocket("wss://ws.thinkbit.com/v2/orderbook/EOS_ETH/0/1/5");
 ```
 
 示例：
