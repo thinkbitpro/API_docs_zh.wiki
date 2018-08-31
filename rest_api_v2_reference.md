@@ -1,11 +1,5 @@
 /market/histories# REST API 参考 v2
 
-## REST简介
-
-关于REST风格，摘录自[维基百科](https://zh.wikipedia.org/wiki/具象状态传输)，如下：
-> **可重新表达的状态迁移**（REST，英文：Representational State Transfer）是Roy Thomas Fielding博士于2000年在他的博士论文中提出来的一种万维网软件架构风格，目的是便于不同软件/程序在网络（例如互联网）中互相传递信息。<br/>
-  目前在三种主流的Web服务实现方案中，因为REST模式与复杂的SOAP和XML-RPC相比更加简洁，越来越多的web服务开始采用REST风格设计和实现。例如，Amazon.com提供接近REST风格的Web服务运行图书查询；雅虎提供的Web服务也是REST风格的。
-
 ## 响应格式
 所有推送消息均为JSON，包含:
 + 预留状态码(**code**);
