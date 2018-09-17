@@ -1,4 +1,4 @@
-/market/histories# REST API 参考 v2
+# REST API 参考 v2
 
 ## 响应格式
 所有推送消息均为JSON，包含:
@@ -65,11 +65,11 @@
 }
 ```
 
-## 路径  
+## 路径
 
 ### 全部交易品种数据
-URI：**/v2/market/pairs**  
-请求方式：**GET**  
+URI：**/v2/market/pairs**
+请求方式：**GET**
 请求示例：
 ``` text
 curl https://api.thinkbit.com/v2/market/pairs
@@ -91,8 +91,8 @@ curl https://api.thinkbit.com/v2/market/pairs
 ```
 
 ### 大盘周期数据
-URI：**/v2/market/histories?period={period}&pairs={pairs}**  
-请求方式：**GET**  
+URI：**/v2/market/histories?period={period}&pairs={pairs}**
+请求方式：**GET**
 请求参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
@@ -104,13 +104,13 @@ URI：**/v2/market/histories?period={period}&pairs={pairs}**
 
 |  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |  
+|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |
 |  5m   |  五分钟  |  2h   |  两小时  |  1w   |    周    |
 |  15m  | 十五分钟 |  4h   |  四小时  |  1M   |    月    |
 |  30m  | 三十分钟 |  6h   |  六小时  |
 |       |         |  12h  | 十二小时 |
 
-请求示例：  
+请求示例：
 不传递**pairs**参数
 ``` text
 curl https://api.thinkbit.com/v2/market/histories?period=1d
@@ -122,7 +122,7 @@ curl https://api.thinkbit.com/v2/market/histories?period=1d
     "code": 0,
     "data": [
         {
-            "time": 1529798400000,  // 时间，单位毫秒  
+            "time": 1529798400000,  // 时间，单位毫秒
             "pair": "ETH_BTC",
             "values": [
                 "0.076973",         // 起始价
@@ -215,7 +215,7 @@ curl https://api.thinkbit.com/v2/market/histories?period=1d
 }
 ```
 
-请求示例：  
+请求示例：
 传递**pairs**参数，并传递一个不存在的交易对
 ``` text
 curl https://api.thinkbit.com/v2/market/history?pairs=ETH_BTC,EOS_BTC,UNKNOWN&period=1d
@@ -227,7 +227,7 @@ curl https://api.thinkbit.com/v2/market/history?pairs=ETH_BTC,EOS_BTC,UNKNOWN&pe
     "code": 0,
     "data": [
         {
-            "time": 1529798400000,  // 时间，单位毫秒  
+            "time": 1529798400000,  // 时间，单位毫秒
             "pair": "ETH_BTC",
             "values": [
                 "0.076973",         // 起始价
@@ -261,15 +261,15 @@ curl https://api.thinkbit.com/v2/market/history?pairs=ETH_BTC,EOS_BTC,UNKNOWN&pe
 ```
 
 ### 大盘报价数据
-URI：**/v2/market/tickers**  
-请求方式：**GET**  
+URI：**/v2/market/tickers**
+请求方式：**GET**
 请求参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
 | ------------- |:------------- | :-----| :-----:|
 | pairs | 字符串 | 指定交易对，以逗号分割 | 否 |
 
-请求示例：  
+请求示例：
 不传递**pair**参数
 ``` text
 curl https://api.thinkbit.com/v2/market/tickers
@@ -374,7 +374,7 @@ curl https://api.thinkbit.com/v2/market/tickers
 }
 ```
 
-请求示例：  
+请求示例：
 传递**pair**参数，并传递一个不存在的交易对
 ``` text
 curl https://api.thinkbit.com/v2/market/tickers?pairs=ETH_BTC,EOS_BTC,UNKNOWN
@@ -421,8 +421,8 @@ curl https://api.thinkbit.com/v2/market/tickers?pairs=ETH_BTC,EOS_BTC,UNKNOWN
 
 ### 报价数据
 
-URI：**/v2/ticker/{pair}**   
-请求方式：**GET**  
+URI：**/v2/ticker/{pair}**
+请求方式：**GET**
 参数：
 
 | 参数名 | 类型   | 说明       | 是否必需 |
@@ -458,9 +458,9 @@ curl https://api.thinkbit.com/v2/ticker/EOS_ETH
 
 ### 周期数据
 
-### 按结果集长度查询周期数据  
-URI：**/v2/history/{pair}?period={period}&size={size}**  
-请求方式：**GET**  
+### 按结果集长度查询周期数据
+URI：**/v2/history/{pair}?period={period}&size={size}**
+请求方式：**GET**
 参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
@@ -473,7 +473,7 @@ URI：**/v2/history/{pair}?period={period}&size={size}**
 
 |  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |  
+|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |
 |  5m   |  五分钟  |  2h   |  两小时  |  1w   |    周    |
 |  15m  | 十五分钟 |  4h   |  四小时  |  1M   |    月    |
 |  30m  | 三十分钟 |  6h   |  六小时  |
@@ -569,9 +569,9 @@ curl https://api.thinkbit.com/v2/history/EOS_ETH?period=1m&size=5
 }
 ```
 
-#### 指定时间范围查询周期数据  
-URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**  
-请求方式：**GET**  
+#### 指定时间范围查询周期数据
+URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**
+请求方式：**GET**
 请求参数：
 
 | 参数名         | 类型        | 类型  | 是否必需 |
@@ -585,7 +585,7 @@ URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**
 
 |  参数  | 定义  |  参数  | 定义  |  参数  | 定义  |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |  
+|  1m   |  一分钟  |  1h   |  一小时  |  1d   |    日    |
 |  5m   |  五分钟  |  2h   |  两小时  |  1w   |    周    |
 |  15m  | 十五分钟 |  4h   |  四小时  |  1M   |    月    |
 |  30m  | 三十分钟 |  6h   |  六小时  |
@@ -596,7 +596,7 @@ URI：**/v2/history/millis/{pair}?period={period}&begin={begin}&end={end}**
 curl https://api.thinkbit.com/v2/history/millis/EOS_ETH?period=1d&begin=1528992000000&end=1529769600000
 ```
 
-响应示例：  
+响应示例：
 ``` javascript
 {
     "code": 0,
@@ -742,8 +742,8 @@ curl https://api.thinkbit.com/v2/history/millis/EOS_ETH?period=1d&begin=15289920
 
 ### 成交数据
 
-URI：**/v2/deal/{pair}?size={size}**  
-请求方式：**GET**  
+URI：**/v2/deal/{pair}?size={size}**
+请求方式：**GET**
 参数：
 
 | 参数名         | 类型  | 说明          | 是否必需 |
@@ -785,8 +785,8 @@ curl https://api.thinkbit.com/v2/deal/EOS_ETH?size=2
 
 ### 订单数据
 
-URI：**/v2/orderbook/{pair}?offset={offset}&accuracy={accuracy}&size={size}**  
-请求方式：**GET**  
+URI：**/v2/orderbook/{pair}?offset={offset}&accuracy={accuracy}&size={size}**
+请求方式：**GET**
 参数：
 
 | 参数名         | 类型        | 说明 | 是否必需 |
@@ -899,9 +899,9 @@ curl https://api.thinkbit.com/v2/orderbook/EOS_ETH?offset=0&accuracy=1&size=5
 
 ### 获取服务器时间
 
-URI：**/v2/time**  
-请求方式：**GET**  
-请求参数：无  
+URI：**/v2/time**
+请求方式：**GET**
+请求参数：无
 请求示例：
 ``` text
 curl https://api.thinkbit.com/v2/time
